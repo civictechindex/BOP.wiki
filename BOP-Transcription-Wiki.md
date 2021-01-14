@@ -2,15 +2,15 @@
 
 # Welcome to the Transcription Wiki!
 
-## Using The Transcription Sheet Template
+## Project definition
 
-This is a wiki on how to process a transcription from a software like otter.ai 
+This is a wiki on how to process a transcription from a software like otter.ai using our Transcription Sheet Template. 
 
 ## Introduction To The Project
 
-### What is [REPLACE WITH YOUR WIKI NAME]?
+### What is the BOP Transcription Template?
 
-[ADD SHORT DESCRIPTION]
+
 
 ### Why do it? 
 The template enables transcribers to import responses directly into a Google sheet where the words and notes can be annotated, completing the transcription process.
