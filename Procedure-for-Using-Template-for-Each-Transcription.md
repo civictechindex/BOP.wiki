@@ -1,10 +1,10 @@
 **_DRAFT NOT YET FILLED OUT_**. -- see the [Civic Tech Index wiki](https://github.com/civictechindex/CTI-website-frontend/wiki) for a working example.
 
-# Welcome to the [REPLACE WITH YOUR WIKI NAME] Wiki!
+# Welcome to the Transcription Wiki!
 
-## Project Definition
+## Using The Transcription Sheet Template
 
-[ADD DEFINITION]
+This is a wiki on how to process a transcription from a software like otter.ai 
 
 ## Introduction To The Project
 
@@ -13,8 +13,7 @@
 [ADD SHORT DESCRIPTION]
 
 ### Why do it? 
-[ADD SHORT WHY]
-
+The template enables transcribers to import responses directly into a Google sheet where the words and notes can be annotated, completing the transcription process.
  
 ### Hasn't it been done already?
 [ADD SHORT ...]
