@@ -24,9 +24,8 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 ### Who are you?
 
 Click the link that applies to you to find a sequence of immediate action steps:
-If you are interested in a role below that we are not currently onboarding for, please fill out this [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfFjYPAQymkAGA9V72wdr2HxpsJ8i2Q_eb_oRp89XM7wz9D0w/viewform) and we will be in contact when we started recruiting for that role.  If you would like to join another project staffed by Hack for LA, please see Hack for LA's [Getting Started](https://www.hackforla.org/getting-started) guide.
 
-- Web Developer - we currently are not onboarding this role. 
+- Web Developer - we currently are not onboarding this role. please fill out this [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfFjYPAQymkAGA9V72wdr2HxpsJ8i2Q_eb_oRp89XM7wz9D0w/viewform) and we will be in contact when we started recruiting for that role.  
 
 - [UI/UX Designer](https://github.com/codeforamerica/brigade-playbook/wiki/UI-UX-Designer)
 
@@ -37,6 +36,8 @@ If you are interested in a role below that we are not currently onboarding for, 
 - [Product Manager/Owner](https://github.com/codeforamerica/brigade-playbook/wiki/Product-Manager-and-Owner)
 
 - [Other Volunteer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Other-Volunteer)
+
+If you would like to join another project staffed by Hack for LA, please see Hack for LA's [Getting Started](https://www.hackforla.org/getting-started) guide.
 
 ***
 
