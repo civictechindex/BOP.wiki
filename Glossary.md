@@ -14,7 +14,7 @@ P&P
 
 [P&P](https://docs.google.com/spreadsheets/d/1N0VSDhYyy5WhX_z18Q0RvLlGO29JGGdMxVsD4X3nFYs/edit#gid=1425278717)
 </td>
-<td>Processes & Practices</td></tr>
+<td>Processes & Practices which generally refers to replicable actions that a brigade has ideated or iterated on to be specifically useful for running a brigade and or producing open source projects</td></tr>
 <tr valign= "top"><td>Practice</td>
 <td>
 
