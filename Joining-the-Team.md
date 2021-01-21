@@ -25,17 +25,23 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-- Web Developer - we currently are not onboarding this role. please fill out this [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfsubPczMp43i-pdL98c4iD7RAWn9rU_1nqz2XeD6O5BpjAkQ/viewform) and we will be in contact when we start recruiting for this role.  
+#### Roles we are currently recruiting for:
 
 - [UI/UX Designer](https://github.com/codeforamerica/brigade-playbook/wiki/UI-UX-Designer)
 
-- [Data Scientist] - we currently are not onboarding this role. please fill out this [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfsubPczMp43i-pdL98c4iD7RAWn9rU_1nqz2XeD6O5BpjAkQ/viewform) and we will be in contact when we start recruiting for this role again.  
-
-- [Content Writer](https://github.com/codeforamerica/brigade-playbook/wiki/Content-Writer)
-
 - [Product Manager/Owner](https://github.com/codeforamerica/brigade-playbook/wiki/Product-Manager-and-Owner)
 
-- [Other Volunteer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Other-Volunteer)
+
+#### Roles we will be recruiting for soon ([express your interest now!](https://docs.google.com/forms/d/e/1FAIpQLSfsubPczMp43i-pdL98c4iD7RAWn9rU_1nqz2XeD6O5BpjAkQ/viewform)):
+we will be in contact when we start recruiting for this role.  
+
+- Web Developer
+
+- Data Scientist  
+
+- Content Writer
+
+- Other Volunteer
 
 If you would like to join another project staffed by Hack for LA, please see Hack for LA's [Getting Started](https://www.hackforla.org/getting-started) guide.
 
