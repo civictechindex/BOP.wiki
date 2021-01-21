@@ -10,7 +10,7 @@ Welcome to the BOP team! This guide will help get you up to speed on what you ne
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
 1. Read [Introduction to the Project](https://docs.google.com/document/d/1P7HmROzkFYVyu7cFkzirwgO-F4i8v6ijQQ4PF44f5bE/edit) if you haven't already read it.  
-1. Join our slack communities [Code for America](http://slack.codeforamerica.org) & [Hack for LA](https://slack.hackforla.org)
+1. Join our slack communities [Code for America](http://slack.codeforamerica.org) & [Hack for LA](https://hackforla-slack.herokuapp.com/)
 1. Join us on the team's slack channel [Code for America](https://cfa.slack.com/archives/C019RCM15FE) and introduce yourself.
 1. Slack our PM Sam or [Serena](https://cfa.slack.com/team/U01HSU06PCY) with your Gmail address.
 1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/1/folders/0AHm1jtnPQgtkUk9PVA).
