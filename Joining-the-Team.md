@@ -26,7 +26,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 Click the link that applies to you to find a sequence of immediate action steps:
 If you are interested in a role below that we are not currently onboarding for, please fill out this google form and we will be in contact when we started recruiting for that role.  If you would like to join another project staffed by Hack for LA, please see Hack for LA's [Getting Started](https://www.hackforla.org/getting-started) guide.
 
-[Web Developer] - we currently are not onboarding this role. 
+Web Developer - we currently are not onboarding this role. 
 
 [UI/UX Designer](https://github.com/codeforamerica/brigade-playbook/wiki/UI-UX-Designer)
 
