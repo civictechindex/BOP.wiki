@@ -15,12 +15,20 @@ P&P
 [P&P](https://docs.google.com/spreadsheets/d/1N0VSDhYyy5WhX_z18Q0RvLlGO29JGGdMxVsD4X3nFYs/edit#gid=1425278717)
 </td>
 <td>Processes & Practices</td></tr>
-<tr valign= "top"><td></td>
+<tr valign= "top"><td>Practice</td>
 <td>
 
 </td>
 <td>
 </td>
-<td></td>
+<td>the customary, habitual, or expected procedure or way of doing of something</td>
+</tr>
+<tr valign= "top"><td>Process</td>
+<td>
+
+</td>
+<td>
+</td>
+<td>a series of actions or steps taken in order to achieve a particular end.</td>
 </tr>
 </table>
