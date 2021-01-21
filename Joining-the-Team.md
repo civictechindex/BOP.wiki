@@ -2,20 +2,20 @@
 
 ### Introduction
 
-Welcome to the [INSERT PROJECT NAME HERE] team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
+Welcome to the BOP team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
 
 ***
 
 ### Let's go!
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
-1. Read [Introduction to the Project](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki) if you haven't already read it.  
-1. Join the [INSERT PROJECT NAME HERE](https://hackforla.slack.com/archives/[INSERT-PROJECT-SLACK-ID]) Slack channel and introduce yourself.
-1. Slack our PM [INSERT PM NAME HERE](https://hackforla.slack.com/team/SLACK-MEMBER-ID-FOR-PM) with your Gmail address.
-1. Accept your Google Drive invite to access the [shared folder](INSERT-GOOGLE-FOLDER-URL).
-1. Add yourself to the [Team Roster](INSERT-GOOGLE-SPREADSHEET-LINK) and inform PM after you have done so.
-1. Review the [Glossary](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Glossary).
-1. Attend our weekly meetings on Thursdays at [INSERT MEETING TIMES].  You can find the link pinned in our slack channel.
+1. Read [Introduction to the Project](https://docs.google.com/document/d/1P7HmROzkFYVyu7cFkzirwgO-F4i8v6ijQQ4PF44f5bE/edit) if you haven't already read it.  
+1. Join the [Code for America](cfa.slack.com) & [Hack for LA](https://hackforla.slack.com/archives/general) Slack channel and introduce yourself.
+1. Slack our PM Sam or Serena (https://hackforla.slack.com/team/U019C4LERSM) with your Gmail address.
+1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/1/folders/0AHm1jtnPQgtkUk9PVA).
+1. Add yourself to the [Team Roster](https://github.com/codeforamerica/brigade-playbook/wiki/The-Team) and inform PM after you have done so.
+1. Review the [Glossary](https://github.com/codeforamerica/brigade-playbook/wiki/Glossary).
+1. Attend our weekly meetings on Tuesdays & Thursdays at [9:00am].  You can find the link pinned in our slack channel.
 
 
 ***
