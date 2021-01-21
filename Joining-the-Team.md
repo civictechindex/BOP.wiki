@@ -33,7 +33,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 
 #### Roles we will be recruiting for soon ([express your interest now!](https://docs.google.com/forms/d/e/1FAIpQLSfsubPczMp43i-pdL98c4iD7RAWn9rU_1nqz2XeD6O5BpjAkQ/viewform)):
-we will be in contact when we start recruiting for this role.  
+we will be in contact when we start recruiting for these roles.  
 
 - Web Developer
 
