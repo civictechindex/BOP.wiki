@@ -29,7 +29,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 - [UI/UX Designer](https://github.com/codeforamerica/brigade-playbook/wiki/UI-UX-Designer)
 
-- [Data Scientist] - we currently are not onboarding this role. please fill out this [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfsubPczMp43i-pdL98c4iD7RAWn9rU_1nqz2XeD6O5BpjAkQ/viewform) and we will be in contact when we start recruiting for this role.  
+- [Data Scientist] - we currently are not onboarding this role. please fill out this [interest form](https://docs.google.com/forms/d/e/1FAIpQLSfsubPczMp43i-pdL98c4iD7RAWn9rU_1nqz2XeD6O5BpjAkQ/viewform) and we will be in contact when we start recruiting for this role again.  
 
 - [Content Writer](https://github.com/codeforamerica/brigade-playbook/wiki/Content-Writer)
 
