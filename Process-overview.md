@@ -2,7 +2,7 @@
 
 🌐 This project is 100% open source, transparent and community led.
 
-This is how we have processed our data.[Research Analysis](https://docs.google.com/document/d/10Z90J2TPnoVy3cG96zawP4rw1eeyrdlahPYgHkbn3Pg/edit)
+This is how we have processed our data[Research Analysis](https://docs.google.com/document/d/10Z90J2TPnoVy3cG96zawP4rw1eeyrdlahPYgHkbn3Pg/edit)
 
 Our work flow is available online at our [Github Project Board](https://github.com/codeforamerica/brigade-playbook/projects/1)  
 
