@@ -1,2 +1,2 @@
 Evey month we have presented our output to the NAC, you can see the most recent update here. [Previous NAC presentations](https://docs.google.com/presentation/d/1GDrwXU03Qp74HLPixdhGjAurs0Z3LqtYpE20A4r-gp8/edit#slide=id.ga7c0dc3d55_0_8)
-Here we have placed every useful processes & practices for any brigade to use [[Link to the external facing P&P](https://docs.google.com/spreadsheets/d/1N0VSDhYyy5WhX_z18Q0RvLlGO29JGGdMxVsD4X3nFYs/edit#gid=1425278717)]
+Here we have placed every useful processes & practices for any brigade to use [Link to the external facing P&P(https://docs.google.com/spreadsheets/d/1N0VSDhYyy5WhX_z18Q0RvLlGO29JGGdMxVsD4X3nFYs/edit#gid=1425278717)]
