@@ -43,7 +43,7 @@ we will be in contact when we start recruiting for these roles.
 
 - Other Volunteer
 
-If you would like to join another project staffed by Hack for LA, please see Hack for LA's [Getting Started](https://www.hackforla.org/getting-started) guide.
+If you are looking to join another project immediately, you can check out other projects staffed by Hack for LA, please see Hack for LA's [Getting Started](https://www.hackforla.org/getting-started) guide.
 
 ***
 
