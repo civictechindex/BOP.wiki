@@ -6,10 +6,10 @@ Each of the resources below can be considered a work-in-progress. These resource
 
 3. This [Software Development Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) is a sample of what the process is generally like at Hack for LA and each project is different. 
 
-4. Review our [OKRS](INSERT-PROJECT-OKRS-SPREADSHEET-LINK).
+4. Review our [OKRS](https://docs.google.com/spreadsheets/u/1/d/12SHS1MqdrelWjWf2xjZd9gMeQ6JFI2E9sZ2B3ODZ1bU/edit#gid=30376616)(Work in progress)
 
 5. Communicate with other product team members and leadership to discuss project priorities and strategic direction.
 
-6. Review the [Project Board](https://github.com/hackforla/[INSERT-REPO-NAME]/projects/1) and the [Product Management issues available on that board](https://hackforla/[INSERT-REPO-NAME]/projects/1?card_filter_query=label%3A%22role%3A+product%2Fproject+mgmt%22) to identify an actionable backlog item.
+6. Review the [Project Board](https://github.com/codeforamerica/brigade-playbook/projects/1?card_filter_query=label%3A%22product+managment%22) and the [Product Management issues available on that board](https://hackforla/[INSERT-REPO-NAME]/projects/1?card_filter_query=label%3A%22role%3A+product%2Fproject+mgmt%22) to identify an actionable backlog item.
 
 7. Review Hack for LA [Product Management Templates](https://github.com/hackforla/product-managment/projects/2).
