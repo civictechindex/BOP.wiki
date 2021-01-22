@@ -14,7 +14,7 @@ Additionally we have some other interrelated tracking tools.
 - [Project Milestones](https://github.com/codeforamerica/brigade-playbook/milestones?direction=asc&sort=title&state=open)
 
 ### Interviews
-In order to be able to do interviews with 80+ brigades we needed to prepare asignificant amount of volunteer User Experience Researcher.  Here are the tools we used for that:
+In order to be able to do interviews with 80+ brigades we needed to prepare asignificant amount of volunteer User Experience Researchers.  Here are the tools we used for that:
 UXR Training
 
 **Resources during training**
