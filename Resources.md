@@ -9,4 +9,4 @@ More resources to be added as project progresses:
 
 ### Internal
 
-[BOP Communication Guide for Document Creation](https://docs.google.com/presentation/d/1uIRCQXKmOYifAhGOQArK0JMmlksE7U4KvuMN0Be11-0/edit)
+- [BOP Communication Guide for Document Creation](https://docs.google.com/presentation/d/1uIRCQXKmOYifAhGOQArK0JMmlksE7U4KvuMN0Be11-0/edit)
