@@ -33,7 +33,7 @@ We are tracking our progress through our [User Experience Board](https://github.
 
 This is how we are processing our data [Research Analysis](https://docs.google.com/document/d/10Z90J2TPnoVy3cG96zawP4rw1eeyrdlahPYgHkbn3Pg/edit)
 
-Example of an issue that tracks the completion of the work at each step, and which lays out instructions for communicating to the team and how to do the work: https://github.com/codeforamerica/brigade-playbook/issues/83
+Example of a completed issue that tracked the work at each step, and which lays out instructions for communicating to the team and how to do the work: https://github.com/codeforamerica/brigade-playbook/issues/83
 
 ---
 ### For our brigade wide deliverables please see our [Output Page](https://github.com/codeforamerica/brigade-playbook/wiki/Output-overview)
