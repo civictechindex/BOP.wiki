@@ -26,11 +26,5 @@ CFA brigades have been creating guides as they go, and sometimes these are share
 ### So how is this different?
 As the network has grown, it has become harder to identify priorities and share resources effectively.  This project aims to create a framework to comprehensively survey the network and learn from the qualitative and quantitative data, while maintaining transparency. 
 
-## Guiding Objectives
-
-### What are our guiding objectives?
-To listen to brigade leaders and find out what they really need to have a successful brigade.
-To collect useful resources which save time & effort 
-To build a platform to mutual effectiveness.
 
 You can access our [project one sheet here](https://docs.google.com/document/d/1P7HmROzkFYVyu7cFkzirwgO-F4i8v6ijQQ4PF44f5bE/edit).
