@@ -24,7 +24,7 @@ Every brigade has its challenges and successes, This project seeks to collect ef
 CFA brigades have been creating guides as they go, and sometimes these are shared, but not yet in a systematic way. 
 
 ### So how is this different?
-As the network has grown, it has become harder to identify priorities and share resources effectively.  This project aims to create a framework to survey the network and learn from the qualitative and quantitative data, while maintaining transparency. 
+As the network has grown, it has become harder to identify priorities and share resources effectively.  This project aims to create a framework to comprehensively survey the network and learn from the qualitative and quantitative data, while maintaining transparency. 
 
 ## Guiding Objectives
 
