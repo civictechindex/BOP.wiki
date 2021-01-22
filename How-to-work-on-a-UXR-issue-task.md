@@ -1,4 +1,6 @@
-# How to work on an issue/task on the [UXR Team Management board](https://github.com/codeforamerica/brigade-playbook/projects/2)
+# How to work on a UXR issue task
+
+ All the UXR issues are on the [UXR Team Management board](https://github.com/codeforamerica/brigade-playbook/projects/2)
 
 ### Choose an issue that matches your training and skills
 1. Make sure you are onboarded (Google Drive and GitHub)
