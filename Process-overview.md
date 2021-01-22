@@ -3,8 +3,15 @@
 🌐 This project is 100% open source, transparent and community led.
 
 
-### Our project workflow via GitHub project boards
-Our work flow for the entire project is available at our [Github Project Board](https://github.com/codeforamerica/brigade-playbook/projects/1)  
+### Project Tracking
+
+Our work in progress can be seen on our main [Github Project Board](https://github.com/codeforamerica/brigade-playbook/projects/1) 
+
+Additionally we have some other interrelated tracking tools.  
+
+- [OKRs BOP Working document - New/Work In Progress](https://docs.google.com/spreadsheets/d/12SHS1MqdrelWjWf2xjZd9gMeQ6JFI2E9sZ2B3ODZ1bU/)
+
+- [Project Milestones](https://github.com/codeforamerica/brigade-playbook/milestones?direction=asc&sort=title&state=open)
 
 ### Interviews
 In order to be able to do interviews with 80+ brigades we needed to prepare asignificant amount of volunteer User Experience Researcher.  Here are the tools we used for that:
