@@ -35,8 +35,8 @@ This is how we are processing our data [Research Analysis](https://docs.google.c
 
 Example of a completed issue that tracked the work at each step, and which lays out instructions for communicating to the team and how to do the work: https://github.com/codeforamerica/brigade-playbook/issues/83
 
-#### Instructions for working a Interview Analysis issue
-[How to work on a UXR Interview Analysis issue/task](https://github.com/codeforamerica/brigade-playbook/wiki/How-to-work-on-a-UXR-issue-task)
+#### Instructions for self assigning an issue after you have been trained (see Mari for training)
+- [How to work on a UXR Interview Analysis issue/task](https://github.com/codeforamerica/brigade-playbook/wiki/How-to-work-on-a-UXR-issue-task)
 
 #### Instructions for Interview Analysis
 - [Transcription Verification Instructions](https://docs.google.com/document/d/1kTrslqYY0whUjCMxbcV7Ft1nzCr_UTPWXfhomNgOvEw/edit)
