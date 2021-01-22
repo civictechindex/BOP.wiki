@@ -13,7 +13,12 @@ Additionally we have some other interrelated tracking tools.
 
 - [Project Milestones](https://github.com/codeforamerica/brigade-playbook/milestones?direction=asc&sort=title&state=open)
 
-### Interviews
+### Recruiting User Experience Researchers
+Hack for LA recruits in a variety of UX communities when projects teams are needed.
+
+- [UX interest form used by Hack for LA to recruit](https://forms.gle/KGnyFbneG3HVVqp3A)
+
+### Training for Interviews
 In order to be able to do interviews with 80+ brigades we needed to prepare a significant amount of volunteer User Experience Researchers.  Here are the tools we used for the UXR Training:
 
 **Resources during training**
