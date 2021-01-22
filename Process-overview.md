@@ -38,7 +38,7 @@ Example of a completed issue that tracked the work at each step, and which lays 
 #### Instructions for self assigning an issue after you have been trained (see Mari for training)
 - [How to work on a UXR Interview Analysis issue/task](https://github.com/codeforamerica/brigade-playbook/wiki/How-to-work-on-a-UXR-issue-task)
 
-#### Instructions for Interview Analysis
+#### Instructions for Interview Analysis steps (each step can be completed separately)
 - [Transcription Verification Instructions](https://docs.google.com/document/d/1kTrslqYY0whUjCMxbcV7Ft1nzCr_UTPWXfhomNgOvEw/edit)
 - [Data Organization Instructions](https://docs.google.com/document/d/1vJqDQ8Th8kSgisSSiMzDpRHTIWI3ILCX4eOTgMwRdoY/edit)
 - [Coding Instructions](https://docs.google.com/document/u/0/d/10am6Ki0gJKzITt2kcjMsR233oC_9WJneKnFimFc8Mao/edit)
