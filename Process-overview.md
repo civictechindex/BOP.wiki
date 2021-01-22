@@ -31,7 +31,7 @@ In order to be able to do interviews with 80+ brigades we needed to prepare a si
 
 We are tracking our progress through our [User Experience Board](https://github.com/codeforamerica/brigade-playbook/projects/2)
 
-This is how we have processed our data [Research Analysis](https://docs.google.com/document/d/10Z90J2TPnoVy3cG96zawP4rw1eeyrdlahPYgHkbn3Pg/edit)
+This is how we are processing our data [Research Analysis](https://docs.google.com/document/d/10Z90J2TPnoVy3cG96zawP4rw1eeyrdlahPYgHkbn3Pg/edit)
 
 ---
 ### For our brigade wide deliverables please see our [Output Page](https://github.com/codeforamerica/brigade-playbook/wiki/Output-overview)
