@@ -8,7 +8,7 @@ The BOP is short for Brigade Organizers Playbook. It is a collection of resource
 ### Project Overview
 
 <a href="https://youtu.be/diSCWkH5rTI"><img src="https://user-images.githubusercontent.com/37763229/105455294-209cc100-5c38-11eb-9f25-ddf26121ccbe.png" height="100"><br>
-play our lightning talk from Brigade Congress 2020</A>  or review the <a href="https://docs.google.com/presentation/d/114PaYxISNpAs01NuomLJAz2kRMhpnnbYd4dMUo1_fJI/edit?usp=sharing">slide deck</a> (script is in the speakers notes).
+play our lightning talk from Brigade Congress 2020</A> (first 10 min) or review the <a href="https://docs.google.com/presentation/d/114PaYxISNpAs01NuomLJAz2kRMhpnnbYd4dMUo1_fJI/edit?usp=sharing">slide deck</a> (script is in the speakers notes).
 
 The BOP Extension Project seeks to build on the existing product and improve its value as a communal, high-value resource for sharing best practices in topic areas such as fundraising, recruiting members, running remote brigades, project management, setting and achieving DEI goals, etc.
 
