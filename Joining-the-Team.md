@@ -12,8 +12,8 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 1. Read [Introduction to the Project](https://docs.google.com/document/d/1P7HmROzkFYVyu7cFkzirwgO-F4i8v6ijQQ4PF44f5bE/edit) if you haven't already read it.  
 1. Join our slack communities [Code for America](http://slack.codeforamerica.org) & [Hack for LA](https://hackforla.org/slack)
 1. Join us on the team's slack channel [#organizers-playbook](https://cfa.slack.com/archives/C019RCM15FE) and introduce yourself.
-1. Join GitHub, or if you already have an account, send us your GitHub handle.
 1. Slack our PM Sam or [Serena](https://cfa.slack.com/team/U01HSU06PCY) with your Gmail address and GitHub handle.
+1. If you are working as a UX, slack our UX team lead Marianne requesting your UXR number.
 1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/1/folders/0AHm1jtnPQgtkUk9PVA).
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1-0SQyyvZGACrXdh6LKRk1EN2rD2qaHU21eGZ7-O0vwE/edit?usp=drive_web&ouid=116527607586876940242) and inform PM after you have done so.
 1. Review the [Glossary](https://github.com/codeforamerica/brigade-playbook/wiki/Glossary).
