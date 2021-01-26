@@ -5,7 +5,7 @@
 More resources to be added as project progresses:
 
 - [GoFullPage Screenshot Chrome Extension](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en) 
-- [Otter Ai Transcription](https://otter.ai/)
+- [Otter AI Transcription](https://otter.ai/)
 
 ### Internal
 
