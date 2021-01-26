@@ -29,6 +29,15 @@ P&P
 </td>
 <td>
 </td>
-<td>a series of actions or steps taken in order to achieve a particular end.</td>
+<td>a series of actions or steps taken in order to achieve a particular end</td>
+</tr>
+
+<tr valign= "top"><td>BOP</td>
+<td>
+
+</td>
+<td>
+</td>
+<td>acronym for Brigade Organizer's Playbook</td>
 </tr>
 </table>
