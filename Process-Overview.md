@@ -13,14 +13,15 @@ Additionally we have some other interrelated tracking tools.
 
 - [Project Milestones](https://github.com/codeforamerica/brigade-playbook/milestones?direction=asc&sort=title&state=open)
 
-### Recruiting User Experience Researchers
+
+### Step 1. Recruiting User Experience Researchers
 Hack for LA recruits in a variety of UX communities when project teams are needed.
 
 - [UX interest form used by Hack for LA to recruit](https://forms.gle/KGnyFbneG3HVVqp3A)
 
-### [Training for Interviews](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
+### Step 2.[Training for Interviews](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
 
-### [Interview Management and Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep)
+### Step 3 [Interview Management and Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep)
 
 ---
 ### For our brigade wide deliverables please see our [Output Page](https://github.com/codeforamerica/brigade-playbook/wiki/Output-overview)
