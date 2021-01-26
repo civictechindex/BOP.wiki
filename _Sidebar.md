@@ -7,7 +7,7 @@
 [The Team](The-Team)
 
 ## Our Process
-[Process overview](Process-overview)
+[Process Overview](Process-overview)
 
 ## Our Output
 [Output Overview](Output-overview)
