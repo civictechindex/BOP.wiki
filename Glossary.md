@@ -8,7 +8,6 @@ When we have a shiny glossary it will come here.
 <td><b>Description</b></td></tr>
 <tr valign= "top"><td> P&P </td>
 <td> 
-P&P
 </td>
 <td>
 
@@ -40,4 +39,21 @@ P&P
 </td>
 <td>acronym for Brigade Organizer's Playbook</td>
 </tr>
+<tr valign= "top"><td>Cfa</td>
+<td>
+
+</td>
+<td>
+</td>
+<td>acronym for Code for America, the national collection and support for open source civic projects.</td>
+</tr>
+<tr valign= "top"><td>DEI</td>
+<td>
+
+</td>
+<td>
+</td>
+<td>acronym for Diversity Equity & Inclusion. This project is designed around making work fair</td>
+</tr>
 </table>
+
