@@ -20,11 +20,9 @@ Additionally we have some other interrelated tracking tools.
 
 ### Step 3. [Training for Interviews](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
 
-### Step 4. Conduct and Manage Interviews
+### Step 4. [Interview Management and Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep)
 
-### Step 5. [Interview Management and Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep)
-
-### Step 6. [Interview Analysis](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Analysis)
+### Step 5. [Interview Analysis](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Analysis)
 
 ---
 ### For our brigade wide deliverables please see our [Output Page](https://github.com/codeforamerica/brigade-playbook/wiki/Output-overview)
