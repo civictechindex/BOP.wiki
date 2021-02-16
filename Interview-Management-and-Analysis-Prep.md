@@ -8,7 +8,7 @@ _**Insert info about this process**_
 
 [Step2. OtterAI Set-up](https://docs.google.com/document/d/1OfbbleSugZegpgblxL6xC8v_sUGIS58T8X13RRC4VQ0/edit#): Ensures that the interview recordings and auto-transcriptions are organized and accessible.
 
-[Step3. Create and Update 1: Transcription Sheet](https://docs.google.com/document/d/1ZSo1-XfC6gpXT6snyw7UcEororeaZN-lj4UfptcsJ8k/edit?usp=drive_web&ouid=116699334996809624012): Create the Transcription spreadsheet and update our internal Tracking sheet.
+[Step3. Create and Update 1: Transcription Sheet](https://docs.google.com/document/d/1ZSo1-XfC6gpXT6snyw7UcEororeaZN-lj4UfptcsJ8k/edit?usp=drive_web&ouid=116699334996809624012): Create the transcription sheet and update our internal Tracking sheet.
 
 [Step4. Pre-fill Transcription Sheets](https://docs.google.com/document/d/1hdOMIFVPTwg_1PmSeUhg-BTpw4HXO2aVDflLXNY754M/edit#): Ensures that transcription sheets contain all the interview data and are ready for transcription verification and research analysis.
 
