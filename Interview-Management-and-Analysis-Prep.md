@@ -8,7 +8,7 @@ _**Insert info about this process**_
 
 [Step2. OtterAI Set-up](https://docs.google.com/document/d/1OfbbleSugZegpgblxL6xC8v_sUGIS58T8X13RRC4VQ0/edit#)
 
-[Step3. Create and Update 1: Transcription Sheet](https://docs.google.com/document/d/1ZSo1-XfC6gpXT6snyw7UcEororeaZN-lj4UfptcsJ8k/edit?usp=drive_web&ouid=116699334996809624012)
+[Step3. Create and Update 1: Transcription Sheet](https://docs.google.com/document/d/1ZSo1-XfC6gpXT6snyw7UcEororeaZN-lj4UfptcsJ8k/edit?usp=drive_web&ouid=116699334996809624012) Create the Transcription spreadsheet and update it
 
 [Step4. Pre-fill Transcription Sheets](https://docs.google.com/document/d/1hdOMIFVPTwg_1PmSeUhg-BTpw4HXO2aVDflLXNY754M/edit#)
 
