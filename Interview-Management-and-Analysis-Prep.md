@@ -10,7 +10,7 @@ _**Insert info about this process**_
 
 [Step3. Create and Update 1: Transcription Sheet](https://docs.google.com/document/d/1ZSo1-XfC6gpXT6snyw7UcEororeaZN-lj4UfptcsJ8k/edit?usp=drive_web&ouid=116699334996809624012): Create the Transcription spreadsheet and update our internal Tracking sheet.
 
-[Step4. Pre-fill Transcription Sheets](https://docs.google.com/document/d/1hdOMIFVPTwg_1PmSeUhg-BTpw4HXO2aVDflLXNY754M/edit#): Ensure that transcription sheets contain all the interview data and are ready for transcription verification and research analysis.
+[Step4. Pre-fill Transcription Sheets](https://docs.google.com/document/d/1hdOMIFVPTwg_1PmSeUhg-BTpw4HXO2aVDflLXNY754M/edit#): Ensures that transcription sheets contain all the interview data and are ready for transcription verification and research analysis.
 
 [Step5. Create and Update 2: GitHub Issue and P&P](https://docs.google.com/document/d/1peMLcR1PvPstgctPQgVemS8bD10olch_7-Y7fxY_P58/edit): Create the GitHub issue for the UXR Management Project Board with a link to the Transcription Verification & add the Processes & Practices to a specific spreadsheet.
 
