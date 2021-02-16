@@ -3,7 +3,7 @@
 _**Insert info about this process**_
 
 
-#### [Step1. Interview Scheduling](https://docs.google.com/document/d/1cMJIZpYGqWACtk7zEoS5Pj5RKwiUioVj_agzZKKICyc/edit#heading=h.umhaeuaepkun): Ensures that interviews are tracked, that each incoming interview is assigned to an interviewer, and that each interviewee receives a copy of their interview responses.
+[Step1. Interview Scheduling](https://docs.google.com/document/d/1cMJIZpYGqWACtk7zEoS5Pj5RKwiUioVj_agzZKKICyc/edit#heading=h.umhaeuaepkun): Ensures that interviews are tracked, that each incoming interview is assigned to an interviewer, and that each interviewee receives a copy of their interview responses.
 
 
 [Step2. OtterAI Set-up](https://docs.google.com/document/d/1OfbbleSugZegpgblxL6xC8v_sUGIS58T8X13RRC4VQ0/edit#)
