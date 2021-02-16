@@ -16,11 +16,13 @@ Additionally we have some other interrelated tracking tools.
 
 ### Step 1. [Recruiting User Experience Researchers](https://github.com/codeforamerica/brigade-playbook/wiki/Recruiting-User-Experience-Researchers)
 
-### Step 2. [Training for Interviews](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
+### Step 2. Invite Brigade Leads to signup for Interviews
 
-### Step 3. [Interview Management and Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep)
+### Step 3. [Training for Interviews](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
 
-### Step 4. [Interview Analysis](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Analysis)
+### Step 4. [Interview Management and Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep)
+
+### Step 5. [Interview Analysis](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Analysis)
 
 ---
 ### For our brigade wide deliverables please see our [Output Page](https://github.com/codeforamerica/brigade-playbook/wiki/Output-overview)
