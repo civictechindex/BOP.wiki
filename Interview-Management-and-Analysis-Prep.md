@@ -12,5 +12,5 @@ _**Insert info about this process**_
 
 [Step4. Pre-fill Transcription Sheets](https://docs.google.com/document/d/1hdOMIFVPTwg_1PmSeUhg-BTpw4HXO2aVDflLXNY754M/edit#): Ensures that transcription sheets contain all the interview data and are ready for transcription verification and research analysis. (Thad)
 
-[Step5. Create and Update 2: GitHub Issue and P&P](https://docs.google.com/document/d/1peMLcR1PvPstgctPQgVemS8bD10olch_7-Y7fxY_P58/edit): Create the GitHub issue for the UXR Management Project Board with a link to the Transcription Verification & add the Processes & Practices to a specific spreadsheet.(Raquel)
+[Step5. Create and Update 2: GitHub Issue and P&P](https://docs.google.com/document/d/1peMLcR1PvPstgctPQgVemS8bD10olch_7-Y7fxY_P58/edit): Create the GitHub issue for the UXR Management Project Board with a link to the Transcription Verification & add the Processes & Practices to a specific spreadsheet. (Raquel)
 
