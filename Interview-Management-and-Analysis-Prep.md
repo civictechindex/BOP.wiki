@@ -1,7 +1,6 @@
 ### Interview Management and Analysis Prep
 
-_**Insert info about this process**_
-
+WIP
 
 [Step1. Interview Scheduling](https://docs.google.com/document/d/1cMJIZpYGqWACtk7zEoS5Pj5RKwiUioVj_agzZKKICyc/edit#heading=h.umhaeuaepkun): Ensures that interviews are tracked, that each incoming interview is assigned to an interviewer, and that each interviewee receives a copy of their interview responses. (Mari)
 
