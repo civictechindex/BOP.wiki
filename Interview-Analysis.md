@@ -6,7 +6,7 @@ This is how we are processing our data: [Research Analysis Plan](https://docs.go
 
 Example of a completed issue that tracked the work at each step, and which lays out instructions for communicating to the team and how to do the work: https://github.com/codeforamerica/brigade-playbook/issues/83
 
-#### Instructions for self assigning an issue after you have been trained (see Mari for training) - WIP
+#### Instructions for self assigning an issue after you have been trained (see Mari for training) - [WIP](https://github.com/codeforamerica/brigade-playbook/wiki/Make-Training-for-How-to-do-Transcription-Verification)
 - [How to work on a UXR Interview Analysis issue/task](https://github.com/codeforamerica/brigade-playbook/wiki/How-to-work-on-a-UXR-issue-task)
 
 #### Instructions for Interview Analysis steps (each step can be completed separately)
