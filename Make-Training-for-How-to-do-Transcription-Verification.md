@@ -1,0 +1,1 @@
+- [Easy Retro we are using while testing our training](https://easyretro.io/publicboard/goqvAZJ4bDeStqnYW14FABRyoQs1/11709d81-be75-4484-8c3f-99bbcf687967) 
