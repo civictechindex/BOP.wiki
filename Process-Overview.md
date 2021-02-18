@@ -7,7 +7,7 @@ This is our agile process for analysing the needs of Brigade leaders through Int
 ### [Volunteer User Experience Researchers](https://github.com/codeforamerica/brigade-playbook/wiki/Recruiting-User-Experience-Researchers)
 All interviews conducted are done by volunteers learning about UXR.
 
-### [Schedule an Interview with a Brigade Leader](https://docs.google.com/document/d/1cMJIZpYGqWACtk7zEoS5Pj5RKwiUioVj_agzZKKICyc/edit#heading=h.umhaeuaepkun) 
+### [Schedule an Interview with a Brigade Leader](https://github.com/codeforamerica/brigade-playbook/wiki/Arranging-an-Interview-with-a-Brigade-Leader) 
 Brigade leaders are spread across 5 time zones serving over 50 regions.  
 
 ### [Conducting The Interview](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
