@@ -1,5 +1,5 @@
 ### Training for Interviews
-In order to be able to do interviews with 80+ brigades, we needed to prepare a significant amount of volunteer User Experience Researchers.  Here are the tools we used for the UXR Training:
+In order to be able to do interviews with 80+ brigades, we needed to prepare a significant amount of volunteer User Experience Researchers. Primary source research in UX come in form of interviews. Scheduling, conducting, logging and analysis all require UXR training in the tools and processes we used.  
 
 **Resources during interview training**
 - [Training Deck](https://docs.google.com/presentation/d/1oDGQvBvippkJg4D_s4ZPKJHXTyoKDLya8VNZv58mDyY/edit?usp=sharing)
