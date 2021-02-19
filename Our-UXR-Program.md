@@ -24,7 +24,7 @@ Organizing the data of multiple interviews requires scripts that communicate bet
 Going through [the data organization instructions](https://docs.google.com/document/d/1vJqDQ8Th8kSgisSSiMzDpRHTIWI3ILCX4eOTgMwRdoY/edit) you will be able to pull all the data that you verified to a centralised master sheet which has all the responses. 
 
 ## Understanding Tagging
-
+Our tagging stage helps us to organize open ended questions which in this case means additional topics, tagging is the first stage of UX where you interpret direct quotes into a single topic or label.   
 [Tagging Instructions ](https://docs.google.com/document/d/1soNmLMyVspkgz2MMD5DuF_WVBBmnFLFgCPNZDjxjDWI/edit)
 
 [Use this quiz](https://www.fyrebox.com/play/test_3kmkq6aJR) as a self assessment in what you learned for UXR 
