@@ -1,17 +1,26 @@
-In order to be able to operate interviews with 80+ brigades, we needed to prepare a significant amount of volunteer User Experience Researchers. 
-Primary source research in UX means interviews. 
+## Becoming a Fast track UX Researcher
+In order to be able to operate interviews with 80+ brigades, we needed to prepare a significant amount of User Experience Researchers. After we have scheduled, recorded and stored our interviews in our main tracking sheet, we are ready to verify the data collected.
+
 By completing this training you will fully understand how to:
 - Use scheduling software
 - Use transcription software
 - Logging all interview data
 - How we break down interviews analytically
 
-Resources during interview training
+## Understanding Transcription Verification
+In this introductory deck, you will discover more about CfA Brigades and the importance of Transcription Verification.
+
 [Training Deck](https://docs.google.com/presentation/d/1oDGQvBvippkJg4D_s4ZPKJHXTyoKDLya8VNZv58mDyY/edit)
+
+Transcription Verification is ensuring that that verbal answers are reflected correctly in our processes so there is no misinformation. 
+
+[Using these instructions](https://docs.google.com/document/d/1mmwozE1kpQCG3O6eSEO1BSyHeSbX7xeT9pYZZBEl98o/edit#), you will be able to work through a practice sheet of an interview.
+
+
+
+
+Resources during interview training
+
 [Fun Retro Q&A](9https://easyretro.io/publicboard/goqvAZJ4bDeStqnYW14FABRyoQs1/a125b819-7ad6-46a6-8b07-36af72a7daf0) 
 Instructions Review | Interview Practice
-UXR Interview Instructions
-Schedule for indicating availability to conduct interviews post training
-Addition reading: CfA Qualitative Research Guide (QRG)
-Internal Resources
-UXR Volunteer Training Registration Messaging
+
