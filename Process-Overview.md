@@ -10,7 +10,7 @@ All interviews conducted are done by volunteers learning about UXR.
 ### [Schedule an Interview with a Brigade Leader](https://github.com/codeforamerica/brigade-playbook/wiki/Arranging-an-Interview-with-a-Brigade-Leader) 
 Brigade leaders are spread across 5 time zones serving over 50 regions.  
 
-### [Conducting The Interview](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)
+### [Conducting The Interview](https://github.com/codeforamerica/brigade-playbook/wiki/Our-UXR-Program)
 How to conduct a structured interview.
 
 ### [Data Management and Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep)
