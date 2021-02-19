@@ -5,7 +5,7 @@ By completing this training you will fully understand how to:
 - Use scheduling software
 - Use transcription software
 - Logging all interview data
-- How we break down interviews analytically
+- Break down interview data analytically
 
 ## Understanding Transcription Verification
 In this introductory deck, you will discover more about CfA Brigades and the importance of Transcription Verification.
