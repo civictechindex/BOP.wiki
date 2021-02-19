@@ -8,6 +8,6 @@ What to be aware of before reaching out, not adhering to our code of conduct wil
 ## During the Interview
 [Scheduling an interview](https://docs.google.com/document/d/1cMJIZpYGqWACtk7zEoS5Pj5RKwiUioVj_agzZKKICyc/edit#heading=h.umhaeuaepkun)
 
-##After the Interview
+## After the Interview
 
 You will need to ensure that the recording is uploaded to our transcription service Otter.Ai, here are the [instructions for setting up the Otter.ai](https://docs.google.com/document/d/1OfbbleSugZegpgblxL6xC8v_sUGIS58T8X13RRC4VQ0/edit)
