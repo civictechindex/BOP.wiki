@@ -12,11 +12,20 @@ In this introductory deck, you will discover more about CfA Brigades and the imp
 
 [Training Deck](https://docs.google.com/presentation/d/1oDGQvBvippkJg4D_s4ZPKJHXTyoKDLya8VNZv58mDyY/edit)
 
-Transcription Verification is ensuring that that verbal answers are reflected correctly in our processes so there is no misinformation. 
+Transcription Verification is ensuring that that verbal answers are reflected correctly in our processes so there is no misinformation. To begin you will need to become familiar with the [Transcription Sheet Format](https://docs.google.com/document/d/1WDlb7lpDhrS6QGGPIQjzfHUE1tvFI4Ky0drQl-fT01Q/edit#heading=h.kw65gzrtbsck) 
 
 [Using these instructions](https://docs.google.com/document/d/1mmwozE1kpQCG3O6eSEO1BSyHeSbX7xeT9pYZZBEl98o/edit#), you will be able to work through a practice sheet of an interview.
 
+When you have completed your practice interview, you will be assigned a real interview to start on.
 
+## Understanding Data Organization
+Organizing the data of multiple interviews requires scripts that communicate between multiple sheets, dis-organization of data can break the working scripts.
+
+Going through [the data organization instructions](https://docs.google.com/document/d/1vJqDQ8Th8kSgisSSiMzDpRHTIWI3ILCX4eOTgMwRdoY/edit) you will be able to pull all the data that you verified to a centralised master sheet which has all the responses. 
+
+## Understanding Tagging
+
+[Tagging Instructions ](https://docs.google.com/document/d/1soNmLMyVspkgz2MMD5DuF_WVBBmnFLFgCPNZDjxjDWI/edit)
 
 
 Resources during interview training
