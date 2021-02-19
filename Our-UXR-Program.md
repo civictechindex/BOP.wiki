@@ -27,6 +27,7 @@ Going through [the data organization instructions](https://docs.google.com/docum
 
 [Tagging Instructions ](https://docs.google.com/document/d/1soNmLMyVspkgz2MMD5DuF_WVBBmnFLFgCPNZDjxjDWI/edit)
 
+[Use this quiz](https://www.fyrebox.com/play/test_3kmkq6aJR) as a self assessment in what you learned for UXR 
 
 Resources during interview training
 
