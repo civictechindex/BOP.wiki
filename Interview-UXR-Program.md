@@ -27,10 +27,10 @@ Going through [the data organization instructions](https://docs.google.com/docum
 Our tagging stage helps us to organize open ended questions which in this case means additional topics, tagging is the first stage of UX where you interpret direct quotes into a single topic or label.   
 [Tagging Instructions ](https://docs.google.com/document/d/1soNmLMyVspkgz2MMD5DuF_WVBBmnFLFgCPNZDjxjDWI/edit)
 
+
+
+## Resources during interview training
 [Use this quiz](https://www.fyrebox.com/play/test_3kmkq6aJR) as a self assessment in what you learned for UXR 
-
-Resources during interview training
-
 [Fun Retro Q&A](9https://easyretro.io/publicboard/goqvAZJ4bDeStqnYW14FABRyoQs1/a125b819-7ad6-46a6-8b07-36af72a7daf0) 
 Instructions Review | Interview Practice
 
