@@ -1,5 +1,5 @@
 ## Pre-Scheduling
-What to be aware of before reaching out, not adhering to our code of conduct.
+What to be aware of before reaching out, all interviews must comply with our code of conduct.
 [CfA Code of Conduct ](https://github.com/codeforamerica/codeofconduct)
 
 ## Scheduling Communications
