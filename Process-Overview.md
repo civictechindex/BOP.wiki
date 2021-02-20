@@ -8,7 +8,7 @@ This is our agile process for analysing the needs of Brigade leaders through Int
 All interviews conducted are done by volunteers learning about UXR.
 
 ### [Schedule an Interview with a Brigade Leader](https://github.com/codeforamerica/brigade-playbook/wiki/Arranging-an-Interview-with-a-Brigade-Leader) 
-How to conduct a structured interview with Brigade leaders spread across 5 time zones serving over 50 regions.  
+How to conduct a structured interview with Brigade leaders spread across 5 time zones serving over 50 [MSA](https://en.wikipedia.org/wiki/Metropolitan_statistical_area)   
 
 ### [UXR Preparation](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-UXR-Program)
 How to set up and use documents needed to complete the UXR process.
