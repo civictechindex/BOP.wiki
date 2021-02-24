@@ -18,7 +18,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/1/folders/0AHm1jtnPQgtkUk9PVA).
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1-0SQyyvZGACrXdh6LKRk1EN2rD2qaHU21eGZ7-O0vwE/edit?usp=drive_web&ouid=116527607586876940242) and inform PM after you have done so.
 1. Review the [Glossary](https://github.com/codeforamerica/brigade-playbook/wiki/Glossary).
-1. Attend our weekly meetings on Tuesdays, Thursdays and Saturdays.  You can find the links on our project board in the first column on a card called [Team Meetings](https://github.com/codeforamerica/brigade-playbook/projects/1#card-43964552)
+1. Attend our weekly meetings on Tuesdays, Thursdays and Saturdays for the core team, Wednesdays at 11 for the research team.  You can find the links on our project board in the first column on a card called [Team Meetings](https://github.com/codeforamerica/brigade-playbook/projects/1#card-43964552)
 
 ***
 
