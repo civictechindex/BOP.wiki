@@ -4,20 +4,11 @@
 
 This is our agile process for analysing the needs of Brigade leaders through Interviews, we hope to increase Brigade empathy with this process. 
 
-### [Volunteer User Experience Researchers](https://github.com/codeforamerica/brigade-playbook/wiki/Recruiting-User-Experience-Researchers)
-All interviews conducted are done by volunteers learning about UXR.
-
-### [Schedule an Interview with a Brigade Leader](https://github.com/codeforamerica/brigade-playbook/wiki/Arranging-an-Interview-with-a-Brigade-Leader) 
-How to conduct a structured interview with Brigade leaders spread across 5 time zones serving over 50 [MSA](https://en.wikipedia.org/wiki/Metropolitan_statistical_area)'s   
-
-### [UXR Preparation](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-UXR-Program)
-How to set up and use documents needed to complete the UXR process.
-
-### [Data Management and Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep)
-Handling interview data ready for Analysis.
-
-### [Interview Analysis](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Analysis)
-Our methods for analysing qualitative and quantitive data. 
+Step 1. Recruiting User Experience Researchers ### Project Tracking
+Step 2. Invite Brigade Leads to signup for Interviews
+Step 3. Training for Interviews Additionally we have some other interrelated tracking tools.
+Step 4. Interview Management and Analysis Prep - OKRs BOP Working document - New/Work In Progress
+Step 5. Interview Analysis
 
 ### Project Tracking
 
