@@ -10,8 +10,7 @@ This is our agile process for analysing the needs of Brigade leaders through Int
 ### Step 2. Invite Brigade Leads to signup for Interviews	Our work in progress can be seen on our main [Github Project Board](https://github.com/codeforamerica/brigade-playbook/projects/1) 
 
 
-### Step 3. [Training for Interviews](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)	Additionally we have some other interrelated tracking tools.  
-
+### Step 3. [Training for Interviews](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)	
 
 ### Step 4. [Interview Management and Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep)	- [OKRs BOP Working document - New/Work In Progress](https://docs.google.com/spreadsheets/d/12SHS1MqdrelWjWf2xjZd9gMeQ6JFI2E9sZ2B3ODZ1bU/)
 
