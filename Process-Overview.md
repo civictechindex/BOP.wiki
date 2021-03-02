@@ -7,7 +7,7 @@ This is our agile process for analysing the needs of Brigade leaders through Int
 ### Step 1. [Recruiting User Experience Researchers](https://github.com/codeforamerica/brigade-playbook/wiki/Recruiting-User-Experience-Researchers)
 
 
-### Step 2. Invite Brigade Leads to signup for Interviews	Our work in progress can be seen on our main [Github Project Board](https://github.com/codeforamerica/brigade-playbook/projects/1) 
+### Step 2. Invite Brigade Leads to signup for Interview
 
 
 ### Step 3. [Training for Interviews](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)	
