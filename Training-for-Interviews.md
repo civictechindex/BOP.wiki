@@ -10,7 +10,12 @@ This module will teach you how to handle incoming interviews.
 - [UXR Interview Instructions](https://docs.google.com/document/d/1cQumMP3mBUR595ZUkOgxoiLPkLL4WmgRWcAP_e3cWoQ/)
 - [Schedule for indicating availability to conduct interviews post training ](https://docs.google.com/spreadsheets/d/1vSqxDaq8RoNudW3gsqWHLAS6PQCbRAvH7OVuMDYbqBs)
 
+## Internal Processes and Operations
+[Step1. Handling incoming interviews](https://docs.google.com/document/d/1cMJIZpYGqWACtk7zEoS5Pj5RKwiUioVj_agzZKKICyc/edit#heading=h.umhaeuaepkun): Ensures that interviews are tracked, that each incoming interview is assigned to an interviewer, and that each interviewee receives a copy of their interview responses. (Mari)
 
+[Step2. Recording & storing interviews](https://docs.google.com/document/d/1OfbbleSugZegpgblxL6xC8v_sUGIS58T8X13RRC4VQ0/edit#): Ensures that the interview recordings and auto-transcriptions are organized and accessible. (Thad)
+
+[Step3. Internal Interview tracking](https://docs.google.com/document/d/1ZSo1-XfC6gpXT6snyw7UcEororeaZN-lj4UfptcsJ8k/edit?usp=drive_web&ouid=116699334996809624012): Create the transcription sheet and update our internal Tracking sheet. (Raquel)
 
 
 **Internal Resources**
