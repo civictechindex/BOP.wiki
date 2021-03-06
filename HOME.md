@@ -6,8 +6,11 @@
 The BOP is short for Brigade Organizers Playbook. It is a collection of resources, examples and processes for running a successful brigade.
 
 ### Project Overview
-<a href="https://www.awesomescreenshot.com/video/2973866?key=1232d8bab3f5a630a11fd334bff8cdfc"><br>
+<img src="https://user-images.githubusercontent.com/37763229/105455294-209cc100-5c38-11eb-9f25-ddf26121ccbe.png" height="100"><br>
+<a href="https://www.awesomescreenshot.com/video/2973866?key=1232d8bab3f5a630a11fd334bff8cdfc"><br> 
 play our lightning talk from Brigade Congress 2020</A> (first 10 min); 
+
+
 
 Here is the <a href="https://docs.google.com/presentation/d/114PaYxISNpAs01NuomLJAz2kRMhpnnbYd4dMUo1_fJI/edit?usp=sharing">slide deck</a> for further reading.
 
