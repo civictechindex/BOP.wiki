@@ -8,7 +8,7 @@ The BOP is short for Brigade Organizers Playbook. It is a collection of resource
 ### Project Overview
 <img src="https://user-images.githubusercontent.com/37763229/105455294-209cc100-5c38-11eb-9f25-ddf26121ccbe.png" height="100"><br>
 <a href="https://www.awesomescreenshot.com/video/2973866?key=1232d8bab3f5a630a11fd334bff8cdfc"><br> 
-play our lightning talk from Brigade Congress 2020</A> (first 10 min); 
+play our lightning talk from Brigade Congress 2020</A> 
 
 
 
