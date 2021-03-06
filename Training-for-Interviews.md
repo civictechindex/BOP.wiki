@@ -5,7 +5,7 @@ In order to be able to do interviews with 80+ brigades, we needed to prepare a s
 - Module 1 Interviewing Participants
 - Module 2 Transcription Verification
 - Module 3 Data Organization
-- Module 4 Coding
+- Module 4 Thematic Coding
 - Module 5 Tagging
 
 - [Training Deck](https://docs.google.com/presentation/d/1oDGQvBvippkJg4D_s4ZPKJHXTyoKDLya8VNZv58mDyY/edit?usp=sharing)
