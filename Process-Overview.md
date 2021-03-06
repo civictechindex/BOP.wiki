@@ -25,7 +25,7 @@ Our work in progress can be seen on our main [Github Project Board](https://gith
 
 Additionally we have some other interrelated tracking tools.  
 
-- [OKRs BOP Working document - New/Work In Progress](https://docs.google.com/spreadsheets/d/12SHS1MqdrelWjWf2xjZd9gMeQ6JFI2E9sZ2B3ODZ1bU/)
+- [Our OKRS and entire work break down schedule](https://docs.google.com/spreadsheets/d/12SHS1MqdrelWjWf2xjZd9gMeQ6JFI2E9sZ2B3ODZ1bU/edit#gid=848975329)
 
 - [Project Milestones](https://github.com/codeforamerica/brigade-playbook/milestones?direction=asc&sort=title&state=open)
 
