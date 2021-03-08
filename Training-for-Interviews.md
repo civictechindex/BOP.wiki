@@ -8,10 +8,8 @@ This module will teach you how to handle incoming interviews.
 
 - [UXR Interview Instructions](https://docs.google.com/document/d/1cQumMP3mBUR595ZUkOgxoiLPkLL4WmgRWcAP_e3cWoQ/)
 - [Schedule for indicating availability to conduct interviews post training ](https://docs.google.com/spreadsheets/d/1vSqxDaq8RoNudW3gsqWHLAS6PQCbRAvH7OVuMDYbqBs)
-
-## Resources during Interview Training
-
-
+- Here are some tips from our researchers on the best way to collect the data)
 
 **Internal Resources**
 - [UXR Volunteer Training Registration Messaging](https://docs.google.com/document/d/1ZT03kjXwHO9hk_m-1zOnylaRqT38aCZnXbaaQFw0fOY/edit)
+- The [Form](https://docs.google.com/forms/d/e/1FAIpQLScoQYQeB-IBUSelYpaUZfRdc24ZS7DIE3DzVPFQcFcPk_W9Dg/viewform?entry.963965308&entry.666737716&entry.7436934&entry.1312567682&entry.2107947631&entry.7436934&entry.1777111311&entry.1601355305&entry.846496782&entry.702568631&entry.390097366&entry.1257886205&entry.1570492139&entry.1421219581=Tommy+Stone) that we use to collect Qualitative & Quantitative data. 
