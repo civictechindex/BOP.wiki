@@ -7,7 +7,7 @@ This module will teach you what to look out for when transcribing and ensures th
 - [Transcription Verification Instructions](https://docs.google.com/document/d/1kTrslqYY0whUjCMxbcV7Ft1nzCr_UTPWXfhomNgOvEw/edit) 
 
 ## Module 3 Data Organization
-- This module will show you how we collect the conversations in an accessible and organised way. 
+- This module will show you how we collect the conversations in an accessible and organised way using our [Data organization Intrustions](https://docs.google.com/document/d/1vJqDQ8Th8kSgisSSiMzDpRHTIWI3ILCX4eOTgMwRdoY/)
 
 
 
