@@ -12,7 +12,7 @@ Our Analysis is based on what we want to find out from our [Research Analysis Pl
 For Affinity mapping we are using [Miro](https://miro.com/app/board/o9J_kgJShaA=/) 
 We are tracking our progress through our [User Experience Board](https://github.com/codeforamerica/brigade-playbook/projects/2)
 
-#### Instructions for Interview Analysis steps (each step can be completed separately)
+#### Internal Resources
 - [Deck](https://docs.google.com/presentation/d/1wuq7am4UW7P4k2wG41yreQUBePwBe47MO60sW1-vm54/edit) 
 |[Transcription Verification Instructions](https://docs.google.com/document/d/1kTrslqYY0whUjCMxbcV7Ft1nzCr_UTPWXfhomNgOvEw/edit)
 - [Data Organization Instructions](https://docs.google.com/document/d/1vJqDQ8Th8kSgisSSiMzDpRHTIWI3ILCX4eOTgMwRdoY/edit)
