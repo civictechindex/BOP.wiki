@@ -9,11 +9,8 @@ Our Analysis is based on what we want to find out from our [Research Analysis Pl
 
 ## Module 6 Affinity Mapping
 
-For Afinity mapping we are using [Miro](https://miro.com/app/board/o9J_kgJShaA=/) 
+For Affinity mapping we are using [Miro](https://miro.com/app/board/o9J_kgJShaA=/) 
 We are tracking our progress through our [User Experience Board](https://github.com/codeforamerica/brigade-playbook/projects/2)
-
-#### Instructions for self assigning an issue after you have been trained (see Mari for training) - [WIP](https://github.com/codeforamerica/brigade-playbook/wiki/Make-Training-for-How-to-do-Transcription-Verification)
-- [How to work on a UXR Interview Analysis issue/task](https://github.com/codeforamerica/brigade-playbook/wiki/How-to-work-on-a-UXR-issue-task)
 
 #### Instructions for Interview Analysis steps (each step can be completed separately)
 - [Deck](https://docs.google.com/presentation/d/1wuq7am4UW7P4k2wG41yreQUBePwBe47MO60sW1-vm54/edit) 
