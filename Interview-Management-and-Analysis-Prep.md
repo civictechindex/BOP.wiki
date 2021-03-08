@@ -9,11 +9,6 @@ This module will teach you what to look out for when transcribing and ensures th
 ## Module 3 Data Organization
 - This module will show you how we collect the conversations in an accessible and organised way. 
 
-## Module 4 Thematic Coding
-- While analysing text, we will be looking for themes in the discussions as this will influence the way we analyse: [CfA Qualitative Research Guide (QRG)](https://info.codeforamerica.org/qualitative-research)
-
-## Module 5 Tagging
-- Tagging themes is another way of grouping together [tagging instructions](https://docs.google.com/document/d/1soNmLMyVspkgz2MMD5DuF_WVBBmnFLFgCPNZDjxjDWI/)
 
 
 
