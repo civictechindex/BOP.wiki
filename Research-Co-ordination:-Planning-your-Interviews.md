@@ -18,3 +18,5 @@
 
 ## Using Github Template for Analysis
 9. Prepping the Github issue to be assigned to a UX researcher. [Github Issue assignment and walk through](https://docs.google.com/document/d/1peMLcR1PvPstgctPQgVemS8bD10olch_7-Y7fxY_P58/edit)
+
+Example of a completed issue that tracked the work at each step, and which lays out instructions for communicating to the team and how to do the work: https://github.com/codeforamerica/brigade-playbook/issues/83
