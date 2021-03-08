@@ -9,8 +9,8 @@ Our Analysis is based on what we want to find out from our [Research Analysis Pl
 
 ## Module 6: Qualitative: Affinity Mapping
 
-For Affinity mapping we are using [Miro](https://miro.com/app/board/o9J_kgJShaA=/) 
-We are tracking our progress through our [User Experience Board](https://github.com/codeforamerica/brigade-playbook/projects/2)
+-For Affinity mapping we are using [Miro](https://miro.com/app/board/o9J_kgJShaA=/) 
+-We are tracking our progress through our [User Experience Board](https://github.com/codeforamerica/brigade-playbook/projects/2)
 
 ## Module 7: Quantitative: Data visualization
 
