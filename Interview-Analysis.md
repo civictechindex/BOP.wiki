@@ -7,10 +7,12 @@ Our Analysis is based on what we want to find out from our [Research Analysis Pl
 ## Module 5: Tagging
 - Tagging themes is another way of grouping together [tagging instructions](https://docs.google.com/document/d/1soNmLMyVspkgz2MMD5DuF_WVBBmnFLFgCPNZDjxjDWI/)
 
-## Module 6: Affinity Mapping
+## Module 6: Qualitative: Affinity Mapping
 
 For Affinity mapping we are using [Miro](https://miro.com/app/board/o9J_kgJShaA=/) 
 We are tracking our progress through our [User Experience Board](https://github.com/codeforamerica/brigade-playbook/projects/2)
+
+## Module 7: Quantitative: Data visualization
 
 #### Internal Resources
 - [Deck](https://docs.google.com/presentation/d/1wuq7am4UW7P4k2wG41yreQUBePwBe47MO60sW1-vm54/edit) 
