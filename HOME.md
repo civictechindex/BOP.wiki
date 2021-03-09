@@ -12,7 +12,7 @@ play our lightning talk from Brigade Congress 2020</A>
 
 
 
-Here is the <a href="https://docs.google.com/presentation/d/114PaYxISNpAs01NuomLJAz2kRMhpnnbYd4dMUo1_fJI/edit?usp=sharing">slide deck</a> for further reading.
+Here is the <a href="https://docs.google.com/presentation/d/114PaYxISNpAs01NuomLJAz2kRMhpnnbYd4dMUo1_fJI/edit?usp=sharing">slide deck</a> from the talk.
 
 The BOP Extension Project seeks to build on the existing product and improve its value as a communal, high-value resource for sharing best practices in topic areas such as fundraising, recruiting members, running remote brigades, project management, setting and achieving DEI goals, etc.
 
