@@ -9,7 +9,7 @@ This module will teach you how to handle incoming interviews.
 - [UXR Interview Instructions](https://docs.google.com/document/d/1cQumMP3mBUR595ZUkOgxoiLPkLL4WmgRWcAP_e3cWoQ/)
 - [Schedule for indicating availability to conduct interviews post training ](https://docs.google.com/spreadsheets/d/1vSqxDaq8RoNudW3gsqWHLAS6PQCbRAvH7OVuMDYbqBs)
 - Here are some tips from our researchers on the best way to collect the data
-- On completion of the interview it is ready for the next stage [Management & Analysis](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep/)
+- On completion of the interview it is ready for the next stage Module 2: [Management & Analysis](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep/)
 
 **Internal Resources**
 - [UXR Volunteer Training Registration Messaging](https://docs.google.com/document/d/1ZT03kjXwHO9hk_m-1zOnylaRqT38aCZnXbaaQFw0fOY/edit)
