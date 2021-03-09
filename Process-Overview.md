@@ -8,7 +8,7 @@ This is our agile process for analysing the needs of Brigade leaders through Int
 All interviews conducted are done by volunteers learning about UXR, this is our method for recruitment.
 
 ### Step 2. [Research Co-ordination](https://github.com/codeforamerica/brigade-playbook/wiki/Research-Co-ordination:-Planning-your-Interviews)
-The Procedure to coordinate interview times.
+The Procedure to coordinate data across several sheets
 
 ### Step 3. [Training for Interviews](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)	
 Our Tailored UX Program for new UX Researchers.
