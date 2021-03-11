@@ -21,6 +21,8 @@ How to Manage & Store Interview Data
 ### Step 5. [Interview Analysis](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Analysis)
 Finding themes and key insights in Data.
 
+***
+
 ### Project Tracking
 
 Our work in progress can be seen on our main [Github Project Board](https://github.com/codeforamerica/brigade-playbook/projects/1) 
