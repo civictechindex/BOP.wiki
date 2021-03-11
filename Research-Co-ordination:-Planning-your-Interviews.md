@@ -12,7 +12,7 @@ _* Some of the documents on this Page are currently marked as project core team 
 4. You will need to contact your Potential Interviewees. Here is the communication we used to schedule interviews [what to message Brigade Leaders to arrange an interview](https://docs.google.com/document/d/1ZjNE674nZXDPd2L7ULg_BEjdaOESwMB9exyBNeWakAM/edit#heading=h.tkfm2rozystp)
 
 ## After the Interview
-6. You will need to ensure that the interview recordings and auto-transcriptions are organized and accessible. Here are the [instructions for setting up the Otter.ai*](https://docs.google.com/document/d/1OfbbleSugZegpgblxL6xC8v_sUGIS58T8X13RRC4VQ0/edit)
+6. Ensure that the interview recordings and auto-transcriptions are organized and accessible. Here are the [instructions for setting up the Otter.ai*](https://docs.google.com/document/d/1OfbbleSugZegpgblxL6xC8v_sUGIS58T8X13RRC4VQ0/edit)
 
 7. Create the transcription sheet and update our [internal Tracking sheet*](https://docs.google.com/document/d/1ZSo1-XfC6gpXT6snyw7UcEororeaZN-lj4UfptcsJ8k/edit?usp=drive_web&ouid=116699334996809624012)
 
