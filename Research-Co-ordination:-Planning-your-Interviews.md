@@ -7,7 +7,7 @@ After Interviewers have been trained there are behind the scenes coordinations t
 3. [Following these instructions](https://docs.google.com/document/d/1cMJIZpYGqWACtk7zEoS5Pj5RKwiUioVj_agzZKKICyc/edit#heading=h.umhaeuaepkun) ensures that interviews are tracked, that each incoming interview is assigned to an interviewer, and that each interviewee receives a copy of their interview responses. 
 
 ## Scheduling Communications
-4. You will need to contact your Interview Participants. Here is the communication we used to schedule interviews [what to message Brigade Leaders to arrange an interview](https://docs.google.com/document/d/1ZjNE674nZXDPd2L7ULg_BEjdaOESwMB9exyBNeWakAM/edit#heading=h.tkfm2rozystp)
+4. You will need to contact your Potential Interviewees. Here is the communication we used to schedule interviews [what to message Brigade Leaders to arrange an interview](https://docs.google.com/document/d/1ZjNE674nZXDPd2L7ULg_BEjdaOESwMB9exyBNeWakAM/edit#heading=h.tkfm2rozystp)
 
 ## During the Interview
 5. Conducting a structured non-bias interview [conducting an interview](https://docs.google.com/document/d/1cMJIZpYGqWACtk7zEoS5Pj5RKwiUioVj_agzZKKICyc/edit#heading=h.umhaeuaepkun)
