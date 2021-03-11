@@ -16,7 +16,7 @@ _* Some of the documents on this Page are currently marked as project core team 
 
 7. Create the transcription sheet and update our [internal Tracking sheet*](https://docs.google.com/document/d/1ZSo1-XfC6gpXT6snyw7UcEororeaZN-lj4UfptcsJ8k/edit?usp=drive_web&ouid=116699334996809624012)
 
-8. Ensures that transcription sheets contain all the interview data and are ready for transcription verification and research analysis.[Transcription sheet set up for analysis*](https://docs.google.com/document/d/1hdOMIFVPTwg_1PmSeUhg-BTpw4HXO2aVDflLXNY754M/edit#)
+8. Pre fill the Transcription sheet for the UXRs.  This ensures that transcription sheets contain all the interview data and are ready for transcription verification and research analysis.[Transcription sheet set up for analysis*](https://docs.google.com/document/d/1hdOMIFVPTwg_1PmSeUhg-BTpw4HXO2aVDflLXNY754M/edit#)
 
 ## Using Github Template for Analysis
 9. Prepping the Github issue to be assigned to a UX researcher. [Github Issue assignment and walk through](https://docs.google.com/document/d/1peMLcR1PvPstgctPQgVemS8bD10olch_7-Y7fxY_P58/edit)
