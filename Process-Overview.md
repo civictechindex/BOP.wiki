@@ -13,7 +13,7 @@ The Procedure to coordinate data across several sheets
 ### Step 3. [Training for Interviews](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Interviews)	
 Our Tailored UX Program for new UX Researchers.
 
-### Step 4. [Interview Management and Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep)	
+### Step 4. [Training for Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Analysis-Prep-Training)	
 How to Manage & Store Interview Data
 
 ### Step 5. [Interview Analysis](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Analysis)
