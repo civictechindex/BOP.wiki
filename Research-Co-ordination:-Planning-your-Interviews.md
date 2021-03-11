@@ -1,5 +1,5 @@
 # Behind the scenes preparation by the core team
-After Interviewers have been trained there are behind the scenes coordinations to schedule interviews between trained interviewers and the Interviewees (Brigade Lead)
+After Interviewers have been trained there are behind the scenes coordinations to schedule interviews between trained interviewers and the Interviewees.
  
 ## Pre-Scheduling
 1. All interviews must comply with [CfA Code of Conduct ](https://github.com/codeforamerica/codeofconduct)
