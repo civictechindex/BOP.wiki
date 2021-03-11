@@ -16,6 +16,8 @@ Our Tailored UX Program for new UX Researchers.
 ### Step 4. [Training for Analysis Prep](https://github.com/codeforamerica/brigade-playbook/wiki/Training-for-Analysis-Prep)	
 How to Manage & Store Interview Data
 
+## The following items are under construction
+
 ### Step 5. [Interview Analysis](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Analysis)
 Finding themes and key insights in Data.
 
