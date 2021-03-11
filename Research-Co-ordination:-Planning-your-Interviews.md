@@ -1,3 +1,5 @@
+# Behind the scenes preparation by the core team
+After Interviewers have been trained there are behind the scenes coordinations to setup scheduling, 
 ## Pre-Scheduling
 1. All interviews must comply with [CfA Code of Conduct ](https://github.com/codeforamerica/codeofconduct)
 2. Use a software like [Calendly](https://calendly.com/) to plan your Interview schedule.
