@@ -1,5 +1,7 @@
 # Behind the scenes preparation by the core team
 After Interviewers have been trained there are behind the scenes coordinations to schedule interviews between trained interviewers and the Interviewees.
+
+Some of the documents on this Page are currently marked as project core team eyes only.  We are in the process of identifying which documents we can make public.  If you would like access to our drive so that you can replicate this project or its tools, please reach out to Bonnie Wolfe on the CfA Slack (see [Joining the team](https://github.com/codeforamerica/brigade-playbook/wiki/Joining-the-Team) for details).
  
 ## Pre-Scheduling
 1. All interviews must comply with [CfA Code of Conduct ](https://github.com/codeforamerica/codeofconduct)
