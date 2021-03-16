@@ -12,5 +12,5 @@ This module will teach you how to handle incoming interviews.
 - On completion of the interview it is ready for the next stage Module 2: [Management & Analysis](https://github.com/codeforamerica/brigade-playbook/wiki/Interview-Management-and-Analysis-Prep/)
 
 **Internal Resources**
-- [UXR Volunteer Training Registration Messaging](https://docs.google.com/document/d/1ZT03kjXwHO9hk_m-1zOnylaRqT38aCZnXbaaQFw0fOY/edit)
+- [UXR Volunteer Training Registration Messaging - Interview](https://docs.google.com/document/d/1ZT03kjXwHO9hk_m-1zOnylaRqT38aCZnXbaaQFw0fOY/edit)
 - The [Form](https://docs.google.com/forms/d/e/1FAIpQLScoQYQeB-IBUSelYpaUZfRdc24ZS7DIE3DzVPFQcFcPk_W9Dg/viewform?entry.963965308&entry.666737716&entry.7436934&entry.1312567682&entry.2107947631&entry.7436934&entry.1777111311&entry.1601355305&entry.846496782&entry.702568631&entry.390097366&entry.1257886205&entry.1570492139&entry.1421219581=Tommy+Stone) that we use to collect Qualitative & Quantitative data. 
