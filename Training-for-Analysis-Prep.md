@@ -6,6 +6,7 @@ This module will teach you what to look out for when transcribing and ensures th
 - [Transcription Verification Training Deck](https://docs.google.com/presentation/d/1sF_8uE5GWHC5MuCE1oua64KroTABCnINLwnSBCFuZ6Q/edit?usp=sharing)
 - [Transcription Verification Instructions](https://docs.google.com/document/d/1kTrslqYY0whUjCMxbcV7Ft1nzCr_UTPWXfhomNgOvEw/edit)  
   - Transcription Verification instructions Bitly:  http://bit.ly/BOP-TV
+- Transcription Verification Recruitment Messaging 
 
 ## Module 3: Data Organization
 - This module will show you how we collect the conversations in an accessible and organized way using our [Data organization Instructions](https://docs.google.com/document/d/1vJqDQ8Th8kSgisSSiMzDpRHTIWI3ILCX4eOTgMwRdoY/)
