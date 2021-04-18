@@ -23,6 +23,11 @@ Name: Serena Baleja
 * Slack: CfA Slack
 * Github: Baleja
 
+Name: Aleiya Gafar
+* Role: Product Manager
+* Slack: CfA Slack
+* Github: ag2463
+
 Name: Marianne Miranda
 * Role: UX Research Team Lead
 * Slack: CfA Slack
